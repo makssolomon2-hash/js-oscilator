@@ -1,0 +1,38 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+:root {
+    color: #fff;
+    background: #000;
+    font-family: "Aptos", "Segoe UI", sans-serif;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.slmn-project-root {
+    display: grid;
+    min-height: 100svh;
+    padding: 20px;
+    place-items: center;
+}
+
+.slmn-project-root h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 600;
+}
+
+button {
+    height: 100px;
+    width: 200px;
+    font-size: x-large;
+}
+
+#frequency {
+  width: 80vw;
+}

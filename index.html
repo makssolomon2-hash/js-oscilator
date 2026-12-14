@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js-osc</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <main class="slmn-project-root">
+        <h2>js-osc</h2>
+        <button id="play">Play</button>
+        <button id="stop">Stop</button>
+
+        <select id="wave">
+
+            <option value="sine">Sine</option>
+            <option value="square">Square</option>
+            <option value="triangle">Triangle</option>
+            <option value="sawtooth">Saw</option>
+
+        </select>
+
+        <input type="range" id="frequency" min="0" max="25000" value="440" width="2000px">
+        <span id="display">440 Hz</span>
+    </main>
+    <script type="module" src="/src/script.js"></script>
+</body>
+</html>
